@@ -17,6 +17,10 @@ pip install -U "transformers==5.26.0" "datasets==5.2.0" "qwen_vl_utils>=0.0.14" 
 
 使用 Megatron 后端训练时，还需要安装 Megatron-SWIFT 相关依赖，参考 [Megatron-SWIFT 快速开始](../Megatron-SWIFT/Quick-start.md)。
 
+Transformers 5.26 要求 Hugging Face Hub 2.4 及以上，而 Datasets 4.8.4 将 Hub
+限制在 2.0 以下，因此 Qwen4 环境选择 Datasets 5.2.0。EnvLoop fork 允许 Datasets
+5.x 依赖；既有固定运行环境继续使用原始锁文件。
+
 ## 微调
 
 ### transformers 后端（FSDP2）
