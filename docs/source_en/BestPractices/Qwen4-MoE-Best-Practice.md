@@ -12,10 +12,15 @@ The checkpoint natively supports a 1,048,576-token context.
 
 ```shell
 pip install -U ms-swift
-pip install -U "transformers>=5.26.0" "qwen_vl_utils>=0.0.14" decord
+pip install -U "transformers==5.26.0" "datasets==5.2.0" "qwen_vl_utils>=0.0.14" decord
 ```
 
 Training with the Megatron backend additionally requires the Megatron-SWIFT dependencies, see [Megatron-SWIFT Quick Start](../Megatron-SWIFT/Quick-start.md).
+
+Transformers 5.26 requires Hugging Face Hub 2.4 or later. Datasets 4.8.4 caps
+Hub below 2.0, so the Qwen4 environment selects Datasets 5.2.0. The EnvLoop fork
+permits the Datasets 5.x dependency line; existing frozen runtime versions retain
+their original dependency locks.
 
 ## Fine-tuning
 

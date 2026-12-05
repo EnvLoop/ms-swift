@@ -12,7 +12,7 @@ checkpoint 原生支持 1,048,576 token 上下文。
 
 ```shell
 pip install -U ms-swift
-pip install -U "transformers>=5.26.0" "qwen_vl_utils>=0.0.14" decord
+pip install -U "transformers==5.26.0" "datasets==5.2.0" "qwen_vl_utils>=0.0.14" decord
 ```
 
 使用 Megatron 后端训练时，还需要安装 Megatron-SWIFT 相关依赖，参考 [Megatron-SWIFT 快速开始](../Megatron-SWIFT/Quick-start.md)。
